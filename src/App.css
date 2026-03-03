@@ -1,0 +1,413 @@
+/* Full screen gradient background */
+.home-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Button hover animation */
+.btn-light {
+  transition: 0.3s ease-in-out;
+  border-radius: 30px;
+}
+
+.btn-light:hover {
+  transform: scale(1.1);
+  background-color: #ffffff;
+  color: #764ba2;
+}
+
+/* Smooth text appearance */
+.home-container h1 {
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Login Page Background */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+/* Glass Effect Card */
+.login-card {
+  width: 350px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+/* Rounded Inputs */
+.custom-input {
+  border-radius: 30px;
+  padding: 10px 15px;
+  border: none;
+}
+
+/* Remove input focus border */
+.custom-input:focus {
+  box-shadow: none;
+}
+
+/* Login Button */
+.btn-login {
+  background: white;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-login:hover {
+  background: #f8f9fc;
+  transform: scale(1.05);
+}
+/* Full Page Background */
+.user-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Search Input */
+.search-input {
+  border-radius: 30px;
+  padding: 10px 15px;
+  border: none;
+}
+
+.search-input:focus {
+  box-shadow: none;
+}
+
+/* Search Button */
+.btn-search {
+  background: #ffffff;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-search:hover {
+  transform: scale(1.05);
+}
+
+/* Glass Weather Card */
+.weather-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 25px;
+  color: white;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  transition: 0.4s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-10px);
+}
+/* Background Variations */
+.premium-weather {
+  min-height: 100vh;
+  padding-top: 60px;
+  transition: 0.5s ease;
+}
+
+.default-bg {
+  background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+.hot-bg {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+}
+
+.cold-bg {
+  background: linear-gradient(135deg, #2193b0, #6dd5ed);
+}
+
+.normal-bg {
+  background: linear-gradient(135deg, #373b44, #4286f4);
+}
+
+/* Input */
+.weather-input {
+  border-radius: 30px;
+  border: none;
+  padding: 10px 15px;
+}
+
+.weather-btn {
+  background: white;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.weather-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Glass Cards */
+.weather-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-10px);
+}
+
+/* Fade Animation */
+.fade-in {
+  animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.ultimate-weather {
+  min-height: 100vh;
+  padding-bottom: 50px;
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-10px);
+}
+
+.glass-small {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 10px;
+}
+/* ===== PREMIUM HOME ===== */
+
+.home-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-content {
+  z-index: 2;
+  max-width: 900px;
+  animation: fadeUp 1.5s ease-in-out;
+}
+
+.main-title {
+  font-size: 2.8rem;
+  font-weight: bold;
+}
+
+.subtitle {
+  margin-top: 15px;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Floating Circles */
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: float 8s infinite ease-in-out;
+}
+
+.c1 {
+  width: 200px;
+  height: 200px;
+  top: 10%;
+  left: 10%;
+}
+
+.c2 {
+  width: 300px;
+  height: 300px;
+  bottom: 15%;
+  right: 10%;
+}
+
+.c3 {
+  width: 150px;
+  height: 150px;
+  top: 50%;
+  left: 70%;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Feature Cards */
+.feature-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px;
+  transition: 0.4s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Button */
+.home-btn {
+  margin-top: 40px;
+  padding: 12px 35px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  font-size: 18px;
+  background: linear-gradient(45deg, #ffcc70, #ff8177);
+  color: white;
+  transition: 0.4s ease;
+  box-shadow: 0 0 15px rgba(255, 150, 100, 0.6);
+}
+
+.home-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 150, 100, 0.9);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+/* ===== PREMIUM LOGIN PAGE ===== */
+
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating Shapes */
+.login-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: float 8s infinite ease-in-out;
+}
+
+.l1 {
+  width: 250px;
+  height: 250px;
+  top: 10%;
+  left: 15%;
+}
+
+.l2 {
+  width: 300px;
+  height: 300px;
+  bottom: 10%;
+  right: 15%;
+}
+
+/* Glass Card */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 25px;
+  padding: 40px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.login-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  opacity: 0.8;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-input:focus {
+  box-shadow: 0 0 10px #fff;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  border: none;
+  font-weight: bold;
+  background: linear-gradient(45deg, #ff8177, #ffcc70);
+  color: white;
+  transition: 0.4s;
+  box-shadow: 0 0 15px rgba(255, 150, 100, 0.6);
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 150, 100, 0.9);
+}
+
+.error-text {
+  color: #ff4d4d;
+  font-size: 0.85rem;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
